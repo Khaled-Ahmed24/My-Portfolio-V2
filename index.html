@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khaled Ahmed | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">Khaled <span>Ahmed</span></h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#volunteering">Volunteering</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <img src="images/1.jpg" alt="Khaled Ahmed Photo" class="profile-pic" />
+      <h2>Hello, I'm <span>Khaled Ahmed Kamal</span></h2>
+      <p>Backend Developer passionate about building efficient and scalable systems using .NET and SQL Server.</p>
+      <a href="Khaled_Ahmed_CV.pdf" class="btn" download>Download CV</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Computer Science graduate with a strong passion for problem solving, software development, and continuous learning. 
+      I’ve worked on several academic and personal projects where I translated ideas into clean, efficient code. 
+      I thrive in collaborative environments and always aim to grow both technically and personally.  
+      I enjoy solving problems, mentoring others, and creating impactful software solutions.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill"><span>C++ / C# / Java</span><div class="bar"><div class="fill" style="width: 95%;"></div></div></div>
+      <div class="skill"><span>ASP.NET / .NET Core</span><div class="bar"><div class="fill" style="width: 90%;"></div></div></div>
+      <div class="skill"><span>SQL / SQL Server</span><div class="bar"><div class="fill" style="width: 88%;"></div></div></div>
+      <div class="skill"><span>OOP / Data Structures</span><div class="bar"><div class="fill" style="width: 85%;"></div></div></div>
+      <div class="skill"><span>Problem Solving</span><div class="bar"><div class="fill" style="width: 92%;"></div></div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects-container">
+        <div class="card">
+        <img src="images/4.png" alt="Team Space Project" />
+        <h3>Job Portal</h3>
+        <p>
+          Web App designed specifically for the Faculty of Computer Science and Information Technology at Assiut University.  
+          <br><strong>Role:</strong> Backend Developer (ASP.NET, SQL Server)
+        </p>
+        <a href="https://github.com/Khaled-Ahmed24/Teamspace" target="_blank" class="btn small">View Project</a>
+      </div>
+      <div class="card">
+        <img src="images/3.png" alt="Job Portal Project" />
+        <h3>Job Portal</h3>
+        <p>
+          Web app connecting companies and job seekers.  
+          <br><strong>Role:</strong> Backend Developer (ASP.NET, SQL Server)
+        </p>
+        <a href="https://github.com/Khaled-Ahmed24/Job-Portal" target="_blank" class="btn small">View Project</a>
+      </div>
+      <div class="card">
+        <img src="images/2.png" alt="Examy Project" />
+        <h3>Examy</h3>
+        <p>
+          Online exam platform providing instant feedback.  
+          <br><strong>Role:</strong> Backend Developer (ASP.NET, SQL Server)
+        </p>
+        <a href="https://github.com/Khaled-Ahmed24/Online_Exam" target="_blank" class="btn small">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="achievements-container">
+      <div class="achievement">
+        <h3>Upper Egypt CPC</h3>
+        <p>Ranked 29th out of 450+ teams (Top 10% for 3 consecutive years).</p>
+      </div>
+      <div class="achievement">
+        <h3>ProgrammingWarfare Finalist</h3>
+        <p>Top 25 out of 100+ teams after 3 elimination rounds.</p>
+      </div>
+      <div class="achievement">
+        <h3>1300+ Problems Solved</h3>
+        <p>Across Codeforces, LeetCode, HackerRank, and UVA platforms.</p>
+      </div>
+      <div class="achievement">
+        <h3>ICPC Winter Camps</h3>
+        <p>Ranked among top 15% of trainees (2023 & 2024).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="volunteering">
+    <h2>Volunteering</h2>
+    <div class="volunteering-container">
+      <div class="volunteering-card">
+        <img src="images/5.jpg" alt="Community Photo" class="profile-pic" />
+        <h3>Mentor — ICPC Assiut University Community</h3>
+        <p>
+          Mentored students in C++ fundamentals and competitive programming,  
+          enhancing their problem-solving skills and algorithmic thinking.
+        </p>
+        <a href="https://www.facebook.com/icpcassiutt" target="_blank" class="btn small">Visit Page</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Let's connect for collaborations or exciting projects</p>
+    <div class="contact-links">
+      <a href="mailto:khaled.ahmed333774@gmail.com" class="btn">Email Me</a>
+      <a href="https://linkedin.com/in/khaled24ahmed" class="btn">LinkedIn</a>
+      <a href="https://github.com/Khaled-Ahmed24" class="btn">GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Khaled Ahmed Kamal | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script>
+    ScrollReveal().reveal('.hero, .card, .skill, .achievement, .volunteering-card', { interval: 150, origin: 'bottom', distance: '40px' });
+  </script>
+</body>
+</html>
